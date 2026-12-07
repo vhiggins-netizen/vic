@@ -1,0 +1,10 @@
+{
+       "name": "breach-sector",
+       "dependencies": {
+           "device": "*"
+       },
+       "files": [
+           "main.ts"
+       ],
+       "preferredEditor": "tsprj"
+   }
